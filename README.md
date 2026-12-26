@@ -1,6 +1,13 @@
-# Dark-Knight
+# Dark Knight
 
 Dark Knight — пиксельная 2D Action RPG с видом сверху в стиле тёмного фэнтези. Рыцарь исследует лес, сражается с гоблинами и собирает монеты, разрушая кусты, камни и пни.
+
+![Рыцарь наносит удар гоблину у реки](docs/screenshots/river-duel.png)
+
+<p align="center">
+  <img src="docs/screenshots/forest-path.png" alt="Два гоблина преграждают рыцарю путь на лесной тропе" width="49%">
+  <img src="docs/screenshots/gold.png" alt="Золотые монеты на поляне у озера" width="49%">
+</p>
 
 ## Особенности
 
@@ -20,3 +27,9 @@ Dark Knight — пиксельная 2D Action RPG с видом сверху в
 ## Запуск
 
 Откройте корневую папку проекта через Unity Hub в Unity 2022.3.62f3. После загрузки пакетов откройте сцену `Assets/Scenes/SampleScene.unity` и нажмите Play.
+
+## Материалы и благодарности
+
+При разработке игры я использовал [плейлист курса на YouTube](https://www.youtube.com/watch?v=lnuoJhv8Ak4&list=PLnvtH-Q9w2ZAF5e5Kfc9p2-GOFdNFAB8s).
+
+[ChatGPT](https://chatgpt.com/) и [Codex](https://openai.com/codex/) помогли мне с программированием, поиском ошибок, оптимизацией, созданием спрайтов и музыки.
